@@ -43,21 +43,36 @@
 # s1.age(10)
 
 
-class InsufficentBlance(Exception):
-    balance=int(input("Enter the bank blance"))
-    withdrawal=int(input("Enter the amount to Withdrawal"))
+# class InsufficentBlance(Exception):
+#     balance=int(input("Enter the bank blance"))
+#     withdrawal=int(input("Enter the amount to Withdrawal"))
 
-    def tally(self):
+#     def tally(self):
+#         try:
+#             if self.withdrawal>self.balance:
+#                 raise InsufficentBlance("InsufficentBlance")
+#             self.balance=self.balance-self.withdrawal
+#             print("Withdrawal done succesful")
+#             print("Account blance is ",self.balance)
+
+#         except InsufficentBlance as i:
+#             print("Error",i)
+#         finally:
+#             print("visit Again")
+# s1=InsufficentBlance()
+# s1.tally()
+
+
+class Marks():
+    def user(self):
         try:
-            if self.withdrawal>self.balance:
-                raise InsufficentBlance("InsufficentBlance")
-            self.balance=self.balance-self.withdrawal
-            print("Withdrawal done succesful")
-            print("Account blance is ",self.balance)
+            marks=int(input("Enter the marks"))
+            if 0>marks or marks>100:
+                raise ValueError("Marks can only be in 0 to 100")
+            print("Marks is valid",marks)
 
-        except InsufficentBlance as i:
-            print("Error",i)
-        finally:
-            print("visit Again")
-s1=InsufficentBlance()
-s1.tally()
+        except ValueError as e:
+            print("Error : ",e)
+
+s1=Marks()
+s1.user()
