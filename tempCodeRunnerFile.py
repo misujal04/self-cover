@@ -1,2 +1,3 @@
-t1= threading.Thread(target=greet)
-t1.start()
+s1.insert()
+# s1.insert()
+# s1.insertatstart()
