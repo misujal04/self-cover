@@ -147,31 +147,79 @@
 # t1.start()
 
 
-import time
-import threading
-def download_file():
-    print("downlad file started")
-    time.sleep(1)
-    print("Download file completed")
+# import time
+# import threading
+# def download_file():
+#     print("downlad file started")
+#     time.sleep(1)
+#     print("Download file completed")
 
-def send_email():
-    print("Email is on the way")
-    time.sleep(2)
-    print("Email send succefully")
+# def send_email():
+#     print("Email is on the way")
+#     time.sleep(2)
+#     print("Email send succefully")
 
-def generate_report():
-    print("report started")
-    time.sleep(3)
-    print("report generated")
+# def generate_report():
+#     print("report started")
+#     time.sleep(3)
+#     print("report generated")
 
-t1=threading.Thread(target=download_file)
-t2=threading.Thread(target=send_email)
-t3=threading.Thread(target=generate_report)
+# t1=threading.Thread(target=download_file)
+# t2=threading.Thread(target=send_email)
+# t3=threading.Thread(target=generate_report)
 
-t1.start()
-t2.start()
-t3.start()
+# t1.start()
+# t2.start()
+# t3.start()
 
-t1.join()
-t2.join()
-t3.join()
+# t1.join()
+# t2.join()
+# t3.join()
+
+# import threading
+# counter=0
+# def increase_counter():
+#     global counter
+#     for _ in range(1000):
+#         counter+=1
+#     print(counter)
+# t1=threading.Thread(target=increase_counter)
+# t2=threading.Thread(target=increase_counter)
+
+# t1.start()
+# t2.start()
+# t1.join()
+# t2.join()
+
+# print("Counter",counter)
+
+# import threading
+# lock=threading.Lock()
+
+# def task():
+#     lock.acquire()
+#     try:
+#         print("Inside locked section")
+#     finally:
+#         lock.release()
+# t1=threading.Thread(target=task)
+# t2=threading.Thread(target=task)
+# t1.start()
+# t2.start()
+
+# import threading
+# import time
+# def task1():
+#     num=input("Enter the number ")
+#     print(num)
+# def task2():
+#     time.sleep(2)
+#     print("\bro enter fast")
+
+# t1=threading.Thread(target=task1)
+# t2=threading.Thread(target=task2)
+
+# t1.start()
+# t2.start()
+
+

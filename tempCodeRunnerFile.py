@@ -1,3 +1,2 @@
-import platform
-x=platform.dir()
-print(x)
+t1= threading.Thread(target=greet)
+t1.start()
