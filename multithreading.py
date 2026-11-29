@@ -222,4 +222,17 @@
 # t1.start()
 # t2.start()
 
+import time
+import threading
+lock=threading.Lock()
+def task1():
+    lock.acquire()
+    print("Enter the lock")
+    time.sleep(2)
+    lock.release()
 
+
+t1=threading.Thread(target=task1)
+t2=threading.Thread(target=task1)
+t1.start()
+t2.start()
