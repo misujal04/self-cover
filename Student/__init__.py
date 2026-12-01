@@ -1,0 +1,2 @@
+from student import student_info
+from result import student_percentage
