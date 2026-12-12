@@ -1,0 +1,58 @@
+import pandas as pd
+data={
+    "python":[78,85,94,82],
+    "DSA":[89,45,96,79],
+    "ADBMS":[63,65,68,69],
+    "NT":[56,58,71,63]
+}
+
+# df=pd.DataFrame(data)
+# print(df)
+
+marks=pd.Series([78,89,63,56])
+print(marks)
+
+#creating series with custom index 
+marks=pd.Series(
+    [78,89,63,56],
+    index=["Rohit","Aarya","Swara","Ketan"]
+)
+print(marks)
+print(marks["Rohit"]and marks["Ketan"])
+
+data={
+    "Stud Name":["Rohit","Aarya","Swara","Ketan"],
+    "python":[78,85,94,82],
+    "DSA":[89,45,96,79],
+    "ADBMS":[63,65,68,69],
+    "NT":[56,58,71,63]
+}
+df=pd.DataFrame(data)
+print(df)
+
+
+#Data Frame Properties
+print(df.shape)
+print(df.columns)
+print(df.index)
+print(df.dtypes)
+print(df.size)
+
+#Select One Column
+#print(df["Stud Name"],df["python"])
+
+#select row
+print(df.loc[3])
+print(df.loc[1:3])
+print(df.loc[0:2])
+print(df.loc[0,'python'])
+
+#Adding one more colun to data frame
+# df["Total"]=df["Python"]+df["DSA"]+df["ADBMS"]+df["NT"]
+# print(df)
+
+
+
+#Renaming a coloumn
+df.rename(columns=["Total"],inplace=True)
+print(df)
