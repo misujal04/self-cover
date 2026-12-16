@@ -5,7 +5,7 @@ for i in range(1,101):
 for j in range(1,101):
     for i in range(1,101):
         if i%j==0:
-            doors[i-1]=not doors[i-1] 
+            doors[i-1]=not doors[i-1]
 
 for i in doors:
-    print(i)
+    print("is open:",i)#code of the day
